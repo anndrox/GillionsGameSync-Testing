@@ -4,29 +4,7 @@ This is the feed for early builds of Gillions Game Sync, a Dalamud plugin that c
 
 ## What it shares
 
-Sharing through Game Sync is optional. You can try the plugin window without pairing. Testing pairs only with the Gillions TEST site, for testers with approved access. You choose what to share in Game Sync settings on the TEST site, and you can turn sharing off at any time. Some categories need a compatible game version or only update after you open the relevant window in game.
-
-**On when you pair (you can turn these off):**
-
-- Inventory, gear and currencies
-- Retainers and ventures
-- Glamour plates and dye colours
-- Achievements, collectibles, quests and character progress, including reputation and Shared FATE progress
-- Gil ledger
-- Hunt progress
-- Submarine voyages
-- Market listings and recent sales you see
-
-Hunt progress, submarine voyages and market updates each have their own switch in Game Sync settings. The rest stop when you disconnect your device.
-
-**Off until you turn them on:**
-
-- Travel and location
-- Live FATEs
-- Character appearance (Testing only)
-- **Party Finder (optional):** Party Finder listings you see in game, including other players' public listings, are sent to Gillions, which passes them on to xivpf.com.
-
-Testing also has a Beastmaster view that stays on your device and does not upload data.
+Sharing is optional, and you can try the plugin window without pairing. Testing pairs only with the Gillions TEST site, for testers with approved access, and you choose what it shares in Game Sync settings there. The [privacy page](https://github.com/anndrox/GillionsGameSync/blob/main/docs/privacy.md) says what the plugin reads, sends and keeps and how to switch it off; [what only the Testing version does](https://github.com/anndrox/GillionsGameSync/blob/main/docs/privacy.md#the-testing-version) has its own section.
 
 ## Install
 
